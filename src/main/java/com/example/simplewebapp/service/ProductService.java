@@ -20,4 +20,22 @@ public class ProductService {
     public void addproduct(Product prod){
         products.add(prod);
     }
+
+    public void updateproduct(Product prod) {
+        int index = 0;
+        for(int i = 0;i<products.size();i++){
+            if(products.get(i).getProdid() == prod.getProdid()){
+                index = i;
+            }
+        }
+        products.set(index,prod);
+    }
+
+    public void deleteproduct(int prodid) {
+        for(int i = 0;i<products.size();i++){
+            if(products.get(i).getProdid() == prodid){
+                products.remove(products.get(i));
+            }
+        }
+    }
 }
