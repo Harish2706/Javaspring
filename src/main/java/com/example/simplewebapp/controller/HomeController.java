@@ -14,6 +14,6 @@ public class HomeController {
     }
     @RequestMapping("/about")
     public String greeta(){
-        return "Welcomes to Tabout";
+        return "Welcomes too Tabout";
     }
 }
