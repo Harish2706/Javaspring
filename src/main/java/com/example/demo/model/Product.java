@@ -1,6 +1,13 @@
 package com.example.demo.model;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import org.springframework.stereotype.Component;
+
+@Component
+@Entity
 public class Product {
+    @Id
     private int prodid;
     private String prodname;
     private int price;
